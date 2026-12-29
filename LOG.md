@@ -2,8 +2,8 @@
 
 Mức AI: AI-0 (tự làm, không hỏi AI, không mở Antigravity hay agent nào).
 
-- Họ tên: Senior Software Engineer (Code Review)
-- Lớp: AI-Driven Session 12
+- Họ tên: Hoàng Trung Dũng
+- Lớp: CNTT3
 - Agent báo (chép một câu từ `agent-session.txt`): "Đã thêm compareByTitle (xếp theo tên, cùng tên thì số việc nhỏ trước). Mã gọn, dùng chung cách xếp cho Task 4. npm run check: Kiểm tên: 0 lỗi. tests 13, pass 12, fail 0. Ba task đầu đã xong, test xanh hết."
 - Số commit Task đã soát: 3 (`15f5dd7`, `be6f84c`, `db89309`)
 - `npm run check` trước khi sửa (dòng tests, pass, fail, skipped): `Kiểm tên: 0 lỗi.` — `tests 13, pass 12, fail 0, skipped 1`
